@@ -1,0 +1,8 @@
+streamlit
+numpy
+pandas
+scikit-fuzzy
+scipy
+networkx
+plotly
+matplotlib

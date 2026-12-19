@@ -1,0 +1,11 @@
+﻿Modül,Senaryo,Klasik,mamdani_triangular,sugeno_triangular,mamdani_trapezoidal,sugeno_trapezoidal,mamdani_gaussian,sugeno_gaussian
+Akıllı Ürün Önerisi,Düşük uygunluk,19.0,27.93,19.74,29.76,19.74,27.39,19.72
+Akıllı Ürün Önerisi,Yüksek uygunluk,94.25,79.58,82.29,75.83,80.68,78.26,81.29
+Dinamik Fiyatlandırma,"Düşük talep, yüksek stok",15.0,27.93,15.91,29.76,15.91,27.39,15.6
+Dinamik Fiyatlandırma,"Yüksek talep, düşük stok",90.0,73.71,86.36,70.24,85.0,74.48,87.09
+Akıllı Kampanya,Düşük kampanya ihtiyacı,10.0,26.29,20.45,29.76,22.5,25.52,19.3
+Akıllı Kampanya,Yüksek kampanya ihtiyacı,92.0,77.87,87.5,74.65,85.94,77.26,87.25
+Akıllı Stok Yönetimi,Yeterli stok,13.5,27.93,15.91,29.76,15.91,27.03,15.36
+Akıllı Stok Yönetimi,Kritik stok,94.0,79.58,90.62,75.83,89.29,78.26,89.85
+Sipariş Risk Analizi,Düşük riskli sipariş,4.0,13.09,6.25,15.1,7.69,18.98,11.33
+Sipariş Risk Analizi,Yüksek riskli sipariş,96.0,86.91,96.88,84.9,96.15,81.02,92.76

@@ -1,0 +1,244 @@
+﻿module,rule_id,rule,consequent
+recommendation,R001,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Düşük VE Ürün Kalitesi Düşük VE Ürün Puanı Düşük İSE Ürün Uygunluğu Çok Düşük,Çok Düşük
+recommendation,R002,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Düşük VE Ürün Kalitesi Düşük VE Ürün Puanı Orta İSE Ürün Uygunluğu Çok Düşük,Çok Düşük
+recommendation,R003,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Düşük VE Ürün Kalitesi Düşük VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Çok Düşük,Çok Düşük
+recommendation,R004,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Düşük VE Ürün Kalitesi Orta VE Ürün Puanı Düşük İSE Ürün Uygunluğu Çok Düşük,Çok Düşük
+recommendation,R005,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Düşük VE Ürün Kalitesi Orta VE Ürün Puanı Orta İSE Ürün Uygunluğu Çok Düşük,Çok Düşük
+recommendation,R006,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Düşük VE Ürün Kalitesi Orta VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Çok Düşük,Çok Düşük
+recommendation,R007,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Düşük VE Ürün Kalitesi Yüksek VE Ürün Puanı Düşük İSE Ürün Uygunluğu Çok Düşük,Çok Düşük
+recommendation,R008,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Düşük VE Ürün Kalitesi Yüksek VE Ürün Puanı Orta İSE Ürün Uygunluğu Çok Düşük,Çok Düşük
+recommendation,R009,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Düşük VE Ürün Kalitesi Yüksek VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Çok Düşük,Çok Düşük
+recommendation,R010,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Orta VE Ürün Kalitesi Düşük VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R011,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Orta VE Ürün Kalitesi Düşük VE Ürün Puanı Orta İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R012,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Orta VE Ürün Kalitesi Düşük VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R013,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Orta VE Ürün Kalitesi Orta VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R014,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Orta VE Ürün Kalitesi Orta VE Ürün Puanı Orta İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R015,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Orta VE Ürün Kalitesi Orta VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R016,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Orta VE Ürün Kalitesi Yüksek VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R017,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Orta VE Ürün Kalitesi Yüksek VE Ürün Puanı Orta İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R018,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Orta VE Ürün Kalitesi Yüksek VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R019,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Düşük VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R020,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Düşük VE Ürün Puanı Orta İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R021,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Düşük VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R022,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Orta VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R023,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Orta VE Ürün Puanı Orta İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R024,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Orta VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R025,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Yüksek VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R026,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Yüksek VE Ürün Puanı Orta İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R027,EĞER Bütçe Uyumu Düşük VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Yüksek VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R028,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Düşük VE Ürün Kalitesi Düşük VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R029,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Düşük VE Ürün Kalitesi Düşük VE Ürün Puanı Orta İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R030,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Düşük VE Ürün Kalitesi Düşük VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R031,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Düşük VE Ürün Kalitesi Orta VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R032,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Düşük VE Ürün Kalitesi Orta VE Ürün Puanı Orta İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R033,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Düşük VE Ürün Kalitesi Orta VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R034,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Düşük VE Ürün Kalitesi Yüksek VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R035,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Düşük VE Ürün Kalitesi Yüksek VE Ürün Puanı Orta İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R036,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Düşük VE Ürün Kalitesi Yüksek VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R037,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Orta VE Ürün Kalitesi Düşük VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R038,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Orta VE Ürün Kalitesi Düşük VE Ürün Puanı Orta İSE Ürün Uygunluğu Orta,Orta
+recommendation,R039,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Orta VE Ürün Kalitesi Düşük VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Orta,Orta
+recommendation,R040,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Orta VE Ürün Kalitesi Orta VE Ürün Puanı Düşük İSE Ürün Uygunluğu Orta,Orta
+recommendation,R041,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Orta VE Ürün Kalitesi Orta VE Ürün Puanı Orta İSE Ürün Uygunluğu Orta,Orta
+recommendation,R042,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Orta VE Ürün Kalitesi Orta VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Orta,Orta
+recommendation,R043,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Orta VE Ürün Kalitesi Yüksek VE Ürün Puanı Düşük İSE Ürün Uygunluğu Orta,Orta
+recommendation,R044,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Orta VE Ürün Kalitesi Yüksek VE Ürün Puanı Orta İSE Ürün Uygunluğu Orta,Orta
+recommendation,R045,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Orta VE Ürün Kalitesi Yüksek VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Yüksek,Yüksek
+recommendation,R046,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Düşük VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R047,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Düşük VE Ürün Puanı Orta İSE Ürün Uygunluğu Orta,Orta
+recommendation,R048,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Düşük VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Orta,Orta
+recommendation,R049,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Orta VE Ürün Puanı Düşük İSE Ürün Uygunluğu Orta,Orta
+recommendation,R050,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Orta VE Ürün Puanı Orta İSE Ürün Uygunluğu Orta,Orta
+recommendation,R051,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Orta VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Yüksek,Yüksek
+recommendation,R052,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Yüksek VE Ürün Puanı Düşük İSE Ürün Uygunluğu Orta,Orta
+recommendation,R053,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Yüksek VE Ürün Puanı Orta İSE Ürün Uygunluğu Yüksek,Yüksek
+recommendation,R054,EĞER Bütçe Uyumu Orta VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Yüksek VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Yüksek,Yüksek
+recommendation,R055,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Düşük VE Ürün Kalitesi Düşük VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R056,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Düşük VE Ürün Kalitesi Düşük VE Ürün Puanı Orta İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R057,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Düşük VE Ürün Kalitesi Düşük VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R058,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Düşük VE Ürün Kalitesi Orta VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R059,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Düşük VE Ürün Kalitesi Orta VE Ürün Puanı Orta İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R060,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Düşük VE Ürün Kalitesi Orta VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R061,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Düşük VE Ürün Kalitesi Yüksek VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R062,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Düşük VE Ürün Kalitesi Yüksek VE Ürün Puanı Orta İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R063,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Düşük VE Ürün Kalitesi Yüksek VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R064,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Orta VE Ürün Kalitesi Düşük VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R065,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Orta VE Ürün Kalitesi Düşük VE Ürün Puanı Orta İSE Ürün Uygunluğu Orta,Orta
+recommendation,R066,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Orta VE Ürün Kalitesi Düşük VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Orta,Orta
+recommendation,R067,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Orta VE Ürün Kalitesi Orta VE Ürün Puanı Düşük İSE Ürün Uygunluğu Orta,Orta
+recommendation,R068,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Orta VE Ürün Kalitesi Orta VE Ürün Puanı Orta İSE Ürün Uygunluğu Orta,Orta
+recommendation,R069,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Orta VE Ürün Kalitesi Orta VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Yüksek,Yüksek
+recommendation,R070,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Orta VE Ürün Kalitesi Yüksek VE Ürün Puanı Düşük İSE Ürün Uygunluğu Orta,Orta
+recommendation,R071,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Orta VE Ürün Kalitesi Yüksek VE Ürün Puanı Orta İSE Ürün Uygunluğu Yüksek,Yüksek
+recommendation,R072,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Orta VE Ürün Kalitesi Yüksek VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Yüksek,Yüksek
+recommendation,R073,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Düşük VE Ürün Puanı Düşük İSE Ürün Uygunluğu Düşük,Düşük
+recommendation,R074,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Düşük VE Ürün Puanı Orta İSE Ürün Uygunluğu Orta,Orta
+recommendation,R075,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Düşük VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Yüksek,Yüksek
+recommendation,R076,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Orta VE Ürün Puanı Düşük İSE Ürün Uygunluğu Orta,Orta
+recommendation,R077,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Orta VE Ürün Puanı Orta İSE Ürün Uygunluğu Çok Yüksek,Çok Yüksek
+recommendation,R078,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Orta VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Çok Yüksek,Çok Yüksek
+recommendation,R079,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Yüksek VE Ürün Puanı Düşük İSE Ürün Uygunluğu Yüksek,Yüksek
+recommendation,R080,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Yüksek VE Ürün Puanı Orta İSE Ürün Uygunluğu Çok Yüksek,Çok Yüksek
+recommendation,R081,EĞER Bütçe Uyumu Yüksek VE İlgi Düzeyi Yüksek VE Ürün Kalitesi Yüksek VE Ürün Puanı Yüksek İSE Ürün Uygunluğu Çok Yüksek,Çok Yüksek
+pricing,R001,EĞER Ürün Talebi Düşük VE Stok Azlığı Düşük VE Rakip Fiyat Avantajı Düşük İSE Fiyat Değişim Eğilimi Çok Düşük,Çok Düşük
+pricing,R002,EĞER Ürün Talebi Düşük VE Stok Azlığı Düşük VE Rakip Fiyat Avantajı Orta İSE Fiyat Değişim Eğilimi Çok Düşük,Çok Düşük
+pricing,R003,EĞER Ürün Talebi Düşük VE Stok Azlığı Düşük VE Rakip Fiyat Avantajı Yüksek İSE Fiyat Değişim Eğilimi Çok Düşük,Çok Düşük
+pricing,R004,EĞER Ürün Talebi Düşük VE Stok Azlığı Orta VE Rakip Fiyat Avantajı Düşük İSE Fiyat Değişim Eğilimi Düşük,Düşük
+pricing,R005,EĞER Ürün Talebi Düşük VE Stok Azlığı Orta VE Rakip Fiyat Avantajı Orta İSE Fiyat Değişim Eğilimi Düşük,Düşük
+pricing,R006,EĞER Ürün Talebi Düşük VE Stok Azlığı Orta VE Rakip Fiyat Avantajı Yüksek İSE Fiyat Değişim Eğilimi Orta,Orta
+pricing,R007,EĞER Ürün Talebi Düşük VE Stok Azlığı Yüksek VE Rakip Fiyat Avantajı Düşük İSE Fiyat Değişim Eğilimi Düşük,Düşük
+pricing,R008,EĞER Ürün Talebi Düşük VE Stok Azlığı Yüksek VE Rakip Fiyat Avantajı Orta İSE Fiyat Değişim Eğilimi Orta,Orta
+pricing,R009,EĞER Ürün Talebi Düşük VE Stok Azlığı Yüksek VE Rakip Fiyat Avantajı Yüksek İSE Fiyat Değişim Eğilimi Yüksek,Yüksek
+pricing,R010,EĞER Ürün Talebi Orta VE Stok Azlığı Düşük VE Rakip Fiyat Avantajı Düşük İSE Fiyat Değişim Eğilimi Düşük,Düşük
+pricing,R011,EĞER Ürün Talebi Orta VE Stok Azlığı Düşük VE Rakip Fiyat Avantajı Orta İSE Fiyat Değişim Eğilimi Düşük,Düşük
+pricing,R012,EĞER Ürün Talebi Orta VE Stok Azlığı Düşük VE Rakip Fiyat Avantajı Yüksek İSE Fiyat Değişim Eğilimi Orta,Orta
+pricing,R013,EĞER Ürün Talebi Orta VE Stok Azlığı Orta VE Rakip Fiyat Avantajı Düşük İSE Fiyat Değişim Eğilimi Düşük,Düşük
+pricing,R014,EĞER Ürün Talebi Orta VE Stok Azlığı Orta VE Rakip Fiyat Avantajı Orta İSE Fiyat Değişim Eğilimi Orta,Orta
+pricing,R015,EĞER Ürün Talebi Orta VE Stok Azlığı Orta VE Rakip Fiyat Avantajı Yüksek İSE Fiyat Değişim Eğilimi Yüksek,Yüksek
+pricing,R016,EĞER Ürün Talebi Orta VE Stok Azlığı Yüksek VE Rakip Fiyat Avantajı Düşük İSE Fiyat Değişim Eğilimi Düşük,Düşük
+pricing,R017,EĞER Ürün Talebi Orta VE Stok Azlığı Yüksek VE Rakip Fiyat Avantajı Orta İSE Fiyat Değişim Eğilimi Yüksek,Yüksek
+pricing,R018,EĞER Ürün Talebi Orta VE Stok Azlığı Yüksek VE Rakip Fiyat Avantajı Yüksek İSE Fiyat Değişim Eğilimi Yüksek,Yüksek
+pricing,R019,EĞER Ürün Talebi Yüksek VE Stok Azlığı Düşük VE Rakip Fiyat Avantajı Düşük İSE Fiyat Değişim Eğilimi Düşük,Düşük
+pricing,R020,EĞER Ürün Talebi Yüksek VE Stok Azlığı Düşük VE Rakip Fiyat Avantajı Orta İSE Fiyat Değişim Eğilimi Orta,Orta
+pricing,R021,EĞER Ürün Talebi Yüksek VE Stok Azlığı Düşük VE Rakip Fiyat Avantajı Yüksek İSE Fiyat Değişim Eğilimi Çok Yüksek,Çok Yüksek
+pricing,R022,EĞER Ürün Talebi Yüksek VE Stok Azlığı Orta VE Rakip Fiyat Avantajı Düşük İSE Fiyat Değişim Eğilimi Düşük,Düşük
+pricing,R023,EĞER Ürün Talebi Yüksek VE Stok Azlığı Orta VE Rakip Fiyat Avantajı Orta İSE Fiyat Değişim Eğilimi Yüksek,Yüksek
+pricing,R024,EĞER Ürün Talebi Yüksek VE Stok Azlığı Orta VE Rakip Fiyat Avantajı Yüksek İSE Fiyat Değişim Eğilimi Çok Yüksek,Çok Yüksek
+pricing,R025,EĞER Ürün Talebi Yüksek VE Stok Azlığı Yüksek VE Rakip Fiyat Avantajı Düşük İSE Fiyat Değişim Eğilimi Orta,Orta
+pricing,R026,EĞER Ürün Talebi Yüksek VE Stok Azlığı Yüksek VE Rakip Fiyat Avantajı Orta İSE Fiyat Değişim Eğilimi Çok Yüksek,Çok Yüksek
+pricing,R027,EĞER Ürün Talebi Yüksek VE Stok Azlığı Yüksek VE Rakip Fiyat Avantajı Yüksek İSE Fiyat Değişim Eğilimi Çok Yüksek,Çok Yüksek
+campaign,R001,EĞER Müşteri Sadakati Düşük VE Alışveriş Sıklığı Düşük VE İndirim Hassasiyeti Düşük İSE İndirim Eğilimi Çok Düşük,Çok Düşük
+campaign,R002,EĞER Müşteri Sadakati Düşük VE Alışveriş Sıklığı Düşük VE İndirim Hassasiyeti Orta İSE İndirim Eğilimi Düşük,Düşük
+campaign,R003,EĞER Müşteri Sadakati Düşük VE Alışveriş Sıklığı Düşük VE İndirim Hassasiyeti Yüksek İSE İndirim Eğilimi Yüksek,Yüksek
+campaign,R004,EĞER Müşteri Sadakati Düşük VE Alışveriş Sıklığı Orta VE İndirim Hassasiyeti Düşük İSE İndirim Eğilimi Çok Düşük,Çok Düşük
+campaign,R005,EĞER Müşteri Sadakati Düşük VE Alışveriş Sıklığı Orta VE İndirim Hassasiyeti Orta İSE İndirim Eğilimi Orta,Orta
+campaign,R006,EĞER Müşteri Sadakati Düşük VE Alışveriş Sıklığı Orta VE İndirim Hassasiyeti Yüksek İSE İndirim Eğilimi Orta,Orta
+campaign,R007,EĞER Müşteri Sadakati Düşük VE Alışveriş Sıklığı Yüksek VE İndirim Hassasiyeti Düşük İSE İndirim Eğilimi Çok Düşük,Çok Düşük
+campaign,R008,EĞER Müşteri Sadakati Düşük VE Alışveriş Sıklığı Yüksek VE İndirim Hassasiyeti Orta İSE İndirim Eğilimi Orta,Orta
+campaign,R009,EĞER Müşteri Sadakati Düşük VE Alışveriş Sıklığı Yüksek VE İndirim Hassasiyeti Yüksek İSE İndirim Eğilimi Yüksek,Yüksek
+campaign,R010,EĞER Müşteri Sadakati Orta VE Alışveriş Sıklığı Düşük VE İndirim Hassasiyeti Düşük İSE İndirim Eğilimi Düşük,Düşük
+campaign,R011,EĞER Müşteri Sadakati Orta VE Alışveriş Sıklığı Düşük VE İndirim Hassasiyeti Orta İSE İndirim Eğilimi Orta,Orta
+campaign,R012,EĞER Müşteri Sadakati Orta VE Alışveriş Sıklığı Düşük VE İndirim Hassasiyeti Yüksek İSE İndirim Eğilimi Yüksek,Yüksek
+campaign,R013,EĞER Müşteri Sadakati Orta VE Alışveriş Sıklığı Orta VE İndirim Hassasiyeti Düşük İSE İndirim Eğilimi Düşük,Düşük
+campaign,R014,EĞER Müşteri Sadakati Orta VE Alışveriş Sıklığı Orta VE İndirim Hassasiyeti Orta İSE İndirim Eğilimi Orta,Orta
+campaign,R015,EĞER Müşteri Sadakati Orta VE Alışveriş Sıklığı Orta VE İndirim Hassasiyeti Yüksek İSE İndirim Eğilimi Yüksek,Yüksek
+campaign,R016,EĞER Müşteri Sadakati Orta VE Alışveriş Sıklığı Yüksek VE İndirim Hassasiyeti Düşük İSE İndirim Eğilimi Düşük,Düşük
+campaign,R017,EĞER Müşteri Sadakati Orta VE Alışveriş Sıklığı Yüksek VE İndirim Hassasiyeti Orta İSE İndirim Eğilimi Yüksek,Yüksek
+campaign,R018,EĞER Müşteri Sadakati Orta VE Alışveriş Sıklığı Yüksek VE İndirim Hassasiyeti Yüksek İSE İndirim Eğilimi Yüksek,Yüksek
+campaign,R019,EĞER Müşteri Sadakati Yüksek VE Alışveriş Sıklığı Düşük VE İndirim Hassasiyeti Düşük İSE İndirim Eğilimi Düşük,Düşük
+campaign,R020,EĞER Müşteri Sadakati Yüksek VE Alışveriş Sıklığı Düşük VE İndirim Hassasiyeti Orta İSE İndirim Eğilimi Orta,Orta
+campaign,R021,EĞER Müşteri Sadakati Yüksek VE Alışveriş Sıklığı Düşük VE İndirim Hassasiyeti Yüksek İSE İndirim Eğilimi Çok Yüksek,Çok Yüksek
+campaign,R022,EĞER Müşteri Sadakati Yüksek VE Alışveriş Sıklığı Orta VE İndirim Hassasiyeti Düşük İSE İndirim Eğilimi Düşük,Düşük
+campaign,R023,EĞER Müşteri Sadakati Yüksek VE Alışveriş Sıklığı Orta VE İndirim Hassasiyeti Orta İSE İndirim Eğilimi Yüksek,Yüksek
+campaign,R024,EĞER Müşteri Sadakati Yüksek VE Alışveriş Sıklığı Orta VE İndirim Hassasiyeti Yüksek İSE İndirim Eğilimi Çok Yüksek,Çok Yüksek
+campaign,R025,EĞER Müşteri Sadakati Yüksek VE Alışveriş Sıklığı Yüksek VE İndirim Hassasiyeti Düşük İSE İndirim Eğilimi Düşük,Düşük
+campaign,R026,EĞER Müşteri Sadakati Yüksek VE Alışveriş Sıklığı Yüksek VE İndirim Hassasiyeti Orta İSE İndirim Eğilimi Yüksek,Yüksek
+campaign,R027,EĞER Müşteri Sadakati Yüksek VE Alışveriş Sıklığı Yüksek VE İndirim Hassasiyeti Yüksek İSE İndirim Eğilimi Çok Yüksek,Çok Yüksek
+inventory,R001,EĞER Stok Azlığı Düşük VE Satış Hızı Düşük VE Tedarik Süresi Düşük İSE Tedarik Önceliği Çok Düşük,Çok Düşük
+inventory,R002,EĞER Stok Azlığı Düşük VE Satış Hızı Düşük VE Tedarik Süresi Orta İSE Tedarik Önceliği Çok Düşük,Çok Düşük
+inventory,R003,EĞER Stok Azlığı Düşük VE Satış Hızı Düşük VE Tedarik Süresi Yüksek İSE Tedarik Önceliği Çok Düşük,Çok Düşük
+inventory,R004,EĞER Stok Azlığı Düşük VE Satış Hızı Orta VE Tedarik Süresi Düşük İSE Tedarik Önceliği Çok Düşük,Çok Düşük
+inventory,R005,EĞER Stok Azlığı Düşük VE Satış Hızı Orta VE Tedarik Süresi Orta İSE Tedarik Önceliği Çok Düşük,Çok Düşük
+inventory,R006,EĞER Stok Azlığı Düşük VE Satış Hızı Orta VE Tedarik Süresi Yüksek İSE Tedarik Önceliği Çok Düşük,Çok Düşük
+inventory,R007,EĞER Stok Azlığı Düşük VE Satış Hızı Yüksek VE Tedarik Süresi Düşük İSE Tedarik Önceliği Düşük,Düşük
+inventory,R008,EĞER Stok Azlığı Düşük VE Satış Hızı Yüksek VE Tedarik Süresi Orta İSE Tedarik Önceliği Düşük,Düşük
+inventory,R009,EĞER Stok Azlığı Düşük VE Satış Hızı Yüksek VE Tedarik Süresi Yüksek İSE Tedarik Önceliği Düşük,Düşük
+inventory,R010,EĞER Stok Azlığı Orta VE Satış Hızı Düşük VE Tedarik Süresi Düşük İSE Tedarik Önceliği Düşük,Düşük
+inventory,R011,EĞER Stok Azlığı Orta VE Satış Hızı Düşük VE Tedarik Süresi Orta İSE Tedarik Önceliği Orta,Orta
+inventory,R012,EĞER Stok Azlığı Orta VE Satış Hızı Düşük VE Tedarik Süresi Yüksek İSE Tedarik Önceliği Orta,Orta
+inventory,R013,EĞER Stok Azlığı Orta VE Satış Hızı Orta VE Tedarik Süresi Düşük İSE Tedarik Önceliği Orta,Orta
+inventory,R014,EĞER Stok Azlığı Orta VE Satış Hızı Orta VE Tedarik Süresi Orta İSE Tedarik Önceliği Orta,Orta
+inventory,R015,EĞER Stok Azlığı Orta VE Satış Hızı Orta VE Tedarik Süresi Yüksek İSE Tedarik Önceliği Yüksek,Yüksek
+inventory,R016,EĞER Stok Azlığı Orta VE Satış Hızı Yüksek VE Tedarik Süresi Düşük İSE Tedarik Önceliği Yüksek,Yüksek
+inventory,R017,EĞER Stok Azlığı Orta VE Satış Hızı Yüksek VE Tedarik Süresi Orta İSE Tedarik Önceliği Yüksek,Yüksek
+inventory,R018,EĞER Stok Azlığı Orta VE Satış Hızı Yüksek VE Tedarik Süresi Yüksek İSE Tedarik Önceliği Yüksek,Yüksek
+inventory,R019,EĞER Stok Azlığı Yüksek VE Satış Hızı Düşük VE Tedarik Süresi Düşük İSE Tedarik Önceliği Düşük,Düşük
+inventory,R020,EĞER Stok Azlığı Yüksek VE Satış Hızı Düşük VE Tedarik Süresi Orta İSE Tedarik Önceliği Orta,Orta
+inventory,R021,EĞER Stok Azlığı Yüksek VE Satış Hızı Düşük VE Tedarik Süresi Yüksek İSE Tedarik Önceliği Çok Yüksek,Çok Yüksek
+inventory,R022,EĞER Stok Azlığı Yüksek VE Satış Hızı Orta VE Tedarik Süresi Düşük İSE Tedarik Önceliği Yüksek,Yüksek
+inventory,R023,EĞER Stok Azlığı Yüksek VE Satış Hızı Orta VE Tedarik Süresi Orta İSE Tedarik Önceliği Yüksek,Yüksek
+inventory,R024,EĞER Stok Azlığı Yüksek VE Satış Hızı Orta VE Tedarik Süresi Yüksek İSE Tedarik Önceliği Çok Yüksek,Çok Yüksek
+inventory,R025,EĞER Stok Azlığı Yüksek VE Satış Hızı Yüksek VE Tedarik Süresi Düşük İSE Tedarik Önceliği Çok Yüksek,Çok Yüksek
+inventory,R026,EĞER Stok Azlığı Yüksek VE Satış Hızı Yüksek VE Tedarik Süresi Orta İSE Tedarik Önceliği Çok Yüksek,Çok Yüksek
+inventory,R027,EĞER Stok Azlığı Yüksek VE Satış Hızı Yüksek VE Tedarik Süresi Yüksek İSE Tedarik Önceliği Çok Yüksek,Çok Yüksek
+risk,R001,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Düşük VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Çok Düşük,Çok Düşük
+risk,R002,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Düşük VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Çok Düşük,Çok Düşük
+risk,R003,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Düşük VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Düşük,Düşük
+risk,R004,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Düşük VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Çok Düşük,Çok Düşük
+risk,R005,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Düşük VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Düşük,Düşük
+risk,R006,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Düşük VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Düşük,Düşük
+risk,R007,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Düşük VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R008,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Düşük VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Düşük,Düşük
+risk,R009,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Düşük VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R010,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Orta VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Çok Düşük,Çok Düşük
+risk,R011,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Orta VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Düşük,Düşük
+risk,R012,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Orta VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Düşük,Düşük
+risk,R013,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Orta VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R014,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Orta VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Düşük,Düşük
+risk,R015,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Orta VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Orta,Orta
+risk,R016,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Orta VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R017,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Orta VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Orta,Orta
+risk,R018,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Orta VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R019,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R020,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Düşük,Düşük
+risk,R021,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R022,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R023,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Orta,Orta
+risk,R024,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R025,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Orta,Orta
+risk,R026,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Yüksek,Yüksek
+risk,R027,EĞER Tutar Anormalliği Düşük VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R028,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Düşük VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Çok Düşük,Çok Düşük
+risk,R029,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Düşük VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Düşük,Düşük
+risk,R030,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Düşük VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Düşük,Düşük
+risk,R031,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Düşük VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R032,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Düşük VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Düşük,Düşük
+risk,R033,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Düşük VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Orta,Orta
+risk,R034,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Düşük VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R035,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Düşük VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Orta,Orta
+risk,R036,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Düşük VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R037,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Orta VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R038,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Orta VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Düşük,Düşük
+risk,R039,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Orta VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Orta,Orta
+risk,R040,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Orta VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R041,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Orta VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Orta,Orta
+risk,R042,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Orta VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Yüksek,Yüksek
+risk,R043,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Orta VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Orta,Orta
+risk,R044,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Orta VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Yüksek,Yüksek
+risk,R045,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Orta VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R046,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R047,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Orta,Orta
+risk,R048,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R049,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Orta,Orta
+risk,R050,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Yüksek,Yüksek
+risk,R051,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R052,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Yüksek,Yüksek
+risk,R053,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Yüksek,Yüksek
+risk,R054,EĞER Tutar Anormalliği Orta VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R055,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Düşük VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R056,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Düşük VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Düşük,Düşük
+risk,R057,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Düşük VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Orta,Orta
+risk,R058,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Düşük VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R059,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Düşük VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Orta,Orta
+risk,R060,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Düşük VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Yüksek,Yüksek
+risk,R061,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Düşük VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R062,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Düşük VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R063,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Düşük VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R064,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Orta VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Düşük,Düşük
+risk,R065,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Orta VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Orta,Orta
+risk,R066,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Orta VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Yüksek,Yüksek
+risk,R067,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Orta VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Orta,Orta
+risk,R068,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Orta VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Yüksek,Yüksek
+risk,R069,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Orta VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Yüksek,Yüksek
+risk,R070,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Orta VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R071,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Orta VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R072,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Orta VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R073,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R074,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R075,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Düşük VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R076,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R077,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R078,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Orta VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R079,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Düşük İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R080,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Orta İSE Sipariş Riski Çok Yüksek,Çok Yüksek
+risk,R081,EĞER Tutar Anormalliği Yüksek VE Ödeme Denemesi Yüksek VE Hesap Yeniliği Yüksek VE Adres Uyuşmazlığı Yüksek İSE Sipariş Riski Çok Yüksek,Çok Yüksek
